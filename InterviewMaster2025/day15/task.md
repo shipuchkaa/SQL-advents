@@ -1,0 +1,2 @@
+# The Grinch's Mischief Tracker
+The Grinch is tracking his daily mischief scores to see how his behavior changes over time. Can you find how many points his score increased or decreased each day compared to the previous day?

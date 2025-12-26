@@ -1,0 +1,2 @@
+# Cozy Snow Day Tasks
+It's a snow day, and Buddy is deciding which tasks he can do from under a blanket. Can you find all tasks that are either marked as 'Work From Home' or 'Low Priority' so he can stay cozy and productive?
